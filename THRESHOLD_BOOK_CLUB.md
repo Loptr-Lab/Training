@@ -18,7 +18,11 @@ meetings, appoint facilitators, create membership or change story/game canon.
    takes the fifteen minutes; reflection afterward is optional, not a quota.
 4. Write a question or a few thoughts in your own words if useful. Name the
    book and use your edition's chapter/page/audio locator. Different editions
-   and reading speeds are welcome. Missing a day never locks anyone out.
+   and reading speeds are welcome. Missing a day never locks anyone out. For an
+   optional personal reading record, [MyBibliotheca](https://mybibliotheca.org/)
+   advertises book/page/audiobook tracking, private notes and data export. It is
+   independent of this circle; the reader page does not connect to it or share
+   notes.
 5. Keep notes private or choose an excerpt to discuss. The existing community
    entrance is https://made-sick.org/join.html. Introduce your book and one
    question there using its normal flow. No notes, identity or consent flags
