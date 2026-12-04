@@ -21,6 +21,16 @@ For the Veiled Dominion / Duet development path, use the [Duet development prove
 
 Do not model this as a direct production-to-engine fork. Preserve provenance and test the boundary between presentation-specific Duet code and reusable engine architecture.
 
+## ATmosphere Games — AT Protocol toolkits
+
+Optional developer reference, reviewed 4 December 2026. Explore [ATmosphere Games toolkits](https://atmosphere.games/tools) and [game record documentation](https://atmosphere.games/docs). Independently maintained projects; verify licensing, maturity and compatibility before adoption.
+
+**Applied example:** [DUET's existing game definition](https://atmosphere.games/the-rift.bsky.social/veiled-dominion-duet) advertises open access with no required or optional player records. It is a browser game, not a Web Tile.
+
+**Evaluation:** [DASL Web Tiles](https://tangled.org/robin.berjon.com/dasl-tiles) are a candidate for isolated, portable side quests; do not migrate DUET's networked game. The [Game Host Kit](https://tangled.org/colorado.atprotocol.space/game-host-kit) is an MIT-licensed JavaScript convention for tile-to-host requests, optional identity, character data and consented saves. It is not an OAuth replacement or an AT Protocol standard. Its upstream examples and tests are documented, not independently executed here. Evaluate against existing DUET [player-owned record work (#24)](https://github.com/Loptr-Lab/duet-solo-hackathon/issues/24); do not add a second storage or authentication system. Astro and Svelte integrations are conditional on framework fit; Godot, Unity and RPG Maker are educational references, not current DUET dependencies.
+
+**Practice:** Read the kit's example and protocol; trace an anonymous session, declined save and allowed save using synthetic data. Check keyboard and screen-reader behavior before any adoption. Keep guest play intact, validate schemas, require explicit consent, and record actual test results in the existing owning issue. No real PDS writes, packages, accounts, purchases or infrastructure are required for this reading exercise.
+
 ## Xbox development workstation path
 
 For a Windows and Xbox game track, use a **Windows x64 PC** for editing, builds, debugging, and local PC playtests. An iPad can remain the planning and remote-access device, but the GDK Visual Studio extensions require x64 Windows; ARM Windows devices are unsupported for those extensions. Microsoft lists Windows 10/11 64-bit for Xbox builds, at least 30 GB free for the GDK installation, the Windows SDK, Visual Studio, and the GDK. [Microsoft PC requirements](https://learn.microsoft.com/en-us/gaming/gdk/docs/gdk-dev/get-started/overviews/set-up-dev-pc) · [Microsoft tool requirements](https://learn.microsoft.com/en-us/gaming/gdk/docs/gdk-dev/get-started/overviews/sdk-and-tools)
